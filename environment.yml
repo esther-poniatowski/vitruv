@@ -23,6 +23,7 @@ dependencies:
   - sphinx                 # documentation generator
   - myst-parser            # Markdown support for Sphinx
   - sphinx-rtd-theme       # ReadTheDocs theme
+  - sphinx-markdown-builder # Markdown output builder for Sphinx
   - sphinx-needs           # for requirements and specifications in Sphinx
   - esbonio                # language server for Sphinx
   # CLI

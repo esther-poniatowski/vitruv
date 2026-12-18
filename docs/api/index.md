@@ -1,22 +1,12 @@
+<a id="api-reference"></a>
+
 # API Reference
 
-## Package Overview
-
-```{eval-rst}
-.. automodule:: vitruv
-   :members:
-   :undoc-members:
-```
-
-## Modules
-
-<!--
-Add one automodule directive per public module. Example:
-
-```{eval-rst}
-.. automodule:: vitruv.core
-   :members:
-   :undoc-members:
-   :show-inheritance:
-```
--->
+* [Top-level](top-level.md)
+  * [vitruv](top-level.md#vitruv)
+  * [Command Line](top-level.md#module-vitruv.cli)
+* [Boundaries](boundaries.md)
+  * [Checks](boundaries.md#module-vitruv.boundaries.checks)
+  * [Sarif](boundaries.md#module-vitruv.boundaries.sarif)
+  * [Scan](boundaries.md#module-vitruv.boundaries.scan)
+  * [Table](boundaries.md#module-vitruv.boundaries.table)

@@ -5,18 +5,6 @@ The analyst who checks a set of tools writes the table: each tool with its folde
 its names, its dependencies, its public interface, the formats that it owns and the formats of other
 tools that it uses, and the entities that no tool may name. The tools themselves declare nothing for
 Vitruv. The schema of the table is `vitruv/schemas/boundaries.schema.json`.
-
-Functions
----------
-load_table(path) -> Table
-    Read and check a boundary table.
-
-Classes
--------
-Table, Tool, OwnedFormat, Entity
-    The checked content of a table.
-TableError
-    A table that breaks its schema, or names a tool, a format or an entity that it lacks.
 """
 
 import json

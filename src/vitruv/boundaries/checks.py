@@ -8,18 +8,6 @@ serializes a format of another tool only through an implementation published by 
 *agnostic tools*, no output, schema, message or test of a tool names a tool that depends on it, a
 renderer, a consumer, or an internal module of another tool. The specification is
 `docs/guide/boundaries.md`.
-
-Functions
----------
-check_tools(table, workspace, only=None) -> list[Finding]
-    Check the rules on the tools of a table, or on one of them.
-
-Classes
--------
-Rule, Finding
-    A rule of boundaries, and one of its violations.
-BoundaryInputError
-    A tool folder or a published file that the table names and the workspace lacks.
 """
 
 import ast
@@ -132,29 +120,21 @@ _SCRIPT_SUFFIXES = (".ts", ".tsx", ".js", ".mjs", ".cjs", ".mts", ".cts")
 class Finding:
     """
     One violation of a rule of boundaries.
-
-    Attributes
-    ----------
-    rule : Rule
-        The rule broken.
-    tool : str
-        The tool that breaks it.
-    path : str
-        The path of the file, relative to the workspace, or the folder of the tool ending with `/`.
-    discriminator : str
-        The offending content: a marker, a path, a module or a format.
-    message : str
-        The explanation.
-    position : tuple[int, int] | None
-        The line and the column of the offending text, None for a whole file or folder.
     """
 
     rule: Rule
+    """The rule broken."""
     tool: str
+    """The tool that breaks it."""
     path: str
+    """The path of the file, relative to the workspace, or the folder of the tool ending with `/`.
+    """
     discriminator: str
+    """The offending content, such as a marker, a path, a module or a format."""
     message: str
+    """The explanation."""
     position: tuple[int, int] | None = None
+    """The line and the column of the offending text, None for a whole file or folder."""
 
 
 def _occurrences(source: SourceFile, literal: str) -> Iterator[tuple[int, int]]:
