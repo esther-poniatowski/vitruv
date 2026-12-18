@@ -1,6 +1,5 @@
 # vitruv
 
-[![Conda](https://img.shields.io/badge/conda-eresthanaconda--channel-blue)](docs/guide/installation.md)
 [![Maintenance](https://img.shields.io/maintenance/yes/2026)]()
 [![Last Commit](https://img.shields.io/github/last-commit/esther-poniatowski/vitruv)](https://github.com/esther-poniatowski/vitruv/commits/main)
 [![Python](https://img.shields.io/badge/python-%E2%89%A53.12-blue)](https://www.python.org/)
@@ -167,7 +166,7 @@ vitruv audit src/ --profile component
 
 | Guide | Content |
 | ----- | ------- |
-| [Installation](docs/guide/installation.md) | Prerequisites, pip/conda/source setup |
+| [Installation](docs/guide/installation.md) | Prerequisites, setup through pip or from source |
 | [Usage](docs/guide/usage.md) | Workflows and detailed examples |
 | [CLI Reference](docs/guide/cli-reference.md) | Full command registry and options |
 | [Configuration](docs/guide/configuration.md) | Audit profiles, rule selection |
