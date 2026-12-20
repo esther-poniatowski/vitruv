@@ -1,12 +1,10 @@
 # Configuration
 
-Vitruv has no project-specific configuration yet. No YAML schema, environment
-variables, or runtime settings exist.
+Vitruv has no project-specific configuration yet. No YAML schema, environment variables, or runtime settings exist.
 
 ## Third-Party Tool Configs
 
-The `config/` directory contains configuration files for third-party
-development tools, organized into two subdirectories.
+The `config/` directory contains configuration files for third-party development tools, organized into two subdirectories.
 
 ### `config/tools/`
 
