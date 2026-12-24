@@ -90,7 +90,7 @@ The analysis framework draws on Robert C. Martin's package metrics (afferent/eff
 
 ### Boundaries Between Tools
 
-- [x] **Boundary check**: `vitruv boundaries check` reports each crossing of a boundary between the tools of a set, against a [boundary table](docs/guide/boundaries.md) that the analyst fills from the packaged template: undeclared formats and dependencies, sibling paths, copies of published files, contracts invented in the namespace of another tool, names of dependents and of entities, and imports of internal modules.
+- [x] **Boundary check**: `vitruv boundaries check` reports each crossing of a boundary between the tools of a set, against a [boundary table](docs/guide/boundaries.md) that the analyst fills from the packaged template: undeclared formats and dependencies, sibling paths, copies of published files, contracts invented in the namespace of another tool, names of dependents and of entities, and imports of internal modules. Vitruv publishes the [schema of the table](src/vitruv/schemas/boundaries.schema.json), `vitruv:boundaries@1`, through the registry `specs/schema-registry.yml`, so that a consumer materializes the schema with Kleisis and validates its tables against it.
 
 ### Scoring and Reporting
 

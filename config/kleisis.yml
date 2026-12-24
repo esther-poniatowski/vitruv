@@ -1,0 +1,9 @@
+# Configuration of Kleisis for the schema of Vitruv; generated files remain outside it.
+_schema: kleisis:configuration@1
+
+paths:
+  owned_schemas: src/vitruv/schemas
+  registry: specs/schema-registry.yml
+
+exports:
+  - vitruv:boundaries@1
