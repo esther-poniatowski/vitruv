@@ -36,7 +36,7 @@ A marker is a literal, searched as written. When a marker ends a contract identi
 
 ## 3. Boundary table
 
-The table is a YAML file of format `vitruv:boundaries@1`, published as the JSON Schema [boundaries.schema.json](../../src/vitruv/schemas/boundaries.schema.json). The packaged [template](../../src/vitruv/templates/boundaries.yml) explains each key. A table holds three sections:
+The table is a YAML file of format `vitruv:boundaries@1`, published as the JSON Schema [boundaries.v1.schema.json](../../src/vitruv/schemas/boundaries.v1.schema.json). The packaged [template](../../src/vitruv/templates/boundaries.yml) explains each key. A table holds three sections:
 
 - `defaults`: the folder of the workspace that holds the tools, and the files outside the scan;
 - `tools`: each tool by name, with its folder, the words naming it, its dependencies, its import roots and its public interface. The tool also lists the formats that it owns, with their markers and published files, and the formats of other tools that it uses, each with the implementation of the owner. Globs may restrict its scan;

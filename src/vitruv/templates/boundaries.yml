@@ -2,7 +2,7 @@
 #
 # The analyst who checks the tools fills this table; the tools declare nothing for Vitruv. Every
 # path is relative to the workspace given by `--workspace`. The specification is
-# docs/guide/boundaries.md of Vitruv, and the schema is vitruv/schemas/boundaries.schema.json.
+# docs/guide/boundaries.md of Vitruv, and the schema is vitruv/schemas/boundaries.v1.schema.json.
 _schema: vitruv:boundaries@1
 
 defaults:

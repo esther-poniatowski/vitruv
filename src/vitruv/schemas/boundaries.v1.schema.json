@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/esther-poniatowski/vitruv/specs/schemas/boundaries.schema.json",
+  "$id": "https://github.com/esther-poniatowski/vitruv/specs/schemas/boundaries.v1.schema.json",
   "title": "vitruv:boundaries@1",
   "description": "the boundary table of a set of tools, written by the analyst who checks them: each tool with its folder, its names, its dependencies, its public interface, the formats that it owns and the formats that it uses, and the entities that no tool may name",
   "type": "object",

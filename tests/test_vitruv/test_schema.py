@@ -19,7 +19,7 @@ from jsonschema import Draft202012Validator  # type: ignore[import-untyped]
 
 from vitruv.boundaries import TableError, load_table
 
-SCHEMA = json.loads(files("vitruv").joinpath("schemas/boundaries.schema.json").read_text("utf-8"))
+SCHEMA = json.loads(files("vitruv").joinpath("schemas/boundaries.v1.schema.json").read_text("utf-8"))
 VALID: dict[str, Any] = {
     "_schema": "vitruv:boundaries@1",
     "defaults": {"folder": "tools", "exclude": ["docs/**"]},

@@ -4,7 +4,7 @@ Reading of a boundary table, the format `vitruv:boundaries@1`.
 The analyst who checks a set of tools writes the table: each tool with its folder in the workspace,
 its names, its dependencies, its public interface, the formats that it owns and the formats of other
 tools that it uses, and the entities that no tool may name. The tools themselves declare nothing for
-Vitruv. The schema of the table is `vitruv/schemas/boundaries.schema.json`.
+Vitruv. The schema of the table is `vitruv/schemas/boundaries.v1.schema.json`.
 """
 
 import json
@@ -104,7 +104,7 @@ class Table:
 @cache
 def _schema() -> dict[str, Any]:
     """Return the packaged schema of a boundary table, read once."""
-    text = files("vitruv").joinpath("schemas/boundaries.schema.json").read_text("utf-8")
+    text = files("vitruv").joinpath("schemas/boundaries.v1.schema.json").read_text("utf-8")
     schema: dict[str, Any] = json.loads(text)
     return schema
 
